@@ -6,6 +6,7 @@ metadata:
   labels:
     app.kubernetes.io/name: myingress
 spec:
+  ingressClassName: traefik
   rules:
   - host: gonische-app.com
     http:
