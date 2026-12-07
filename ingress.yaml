@@ -1,0 +1,19 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: gonische-app-ingress
+  namespace: dev
+  labels:
+    app.kubernetes.io/name: myingress
+spec:
+  rules:
+  - host: gonische-app.com
+    http:
+      paths:
+      - pathType: Prefix
+        path: "/"
+        backend:
+          service:
+            name: gonische-app-service
+            port: 
+              number: 80
