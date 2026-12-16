@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: gonische-app
-          image: dbizzqt/webserv:v2
+          image: dbizzqt/webserv:v1
           ports:
             - containerPort: 8082
       
